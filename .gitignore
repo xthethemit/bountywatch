@@ -1,0 +1,13 @@
+# Runtime data — snapshots are local state, not source.
+data/
+
+# Generated BountyBoard output (rebuild with: python -m bountyboard build)
+board/
+
+# Python
+__pycache__/
+*.pyc
+
+# NOTE: /.kiro is intentionally NOT ignored.
+# The Kiro steering files and specs are part of this project's
+# deliverable and must stay visible in the repository.
